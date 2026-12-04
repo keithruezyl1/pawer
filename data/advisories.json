@@ -1,99 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T04:10:09.738Z",
+  "generated_at": "2026-12-04T05:29:05.496Z",
   "source_attribution": "Visayan Electric Company — public service-interruption advisories (visayanelectric.com)",
   "outages": [
-    {
-      "id": "b469ab71caaac2e6",
-      "start": "2026-11-03T09:00:00+08:00",
-      "end": "2026-11-03T15:00:00+08:00",
-      "duration_minutes": 360,
-      "lgus": [
-        "minglanilla"
-      ],
-      "barangays": [
-        "minglanilla.calajo-an"
-      ],
-      "unknown_area_tokens": [],
-      "areas_raw": "Portion of Calajo-an, Minglanilla, along portions of Cebu South Road.",
-      "purpose_raw": "To improve the reliability of the distribution system serving Brgy. Calajo-an by facilitating reconstruction of secondary lines.",
-      "parse_status": "parsed",
-      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-november-03-08-2026",
-      "source_published_at": "2026-10-29T08:05:16.000Z"
-    },
-    {
-      "id": "8dc1c64f113729c0",
-      "start": "2026-11-03T09:00:00+08:00",
-      "end": "2026-11-03T15:00:00+08:00",
-      "duration_minutes": 360,
-      "lgus": [
-        "cebu-city"
-      ],
-      "barangays": [
-        "cebu-city.banilad"
-      ],
-      "unknown_area_tokens": [],
-      "areas_raw": "Portion of Banilad, Cebu City, along portions of Paseo Angelina, Paseo Erlinda, Paseo Pantaleon, Paseo Amanda, Paseo Rodulfo, Paseo Siegfredo & Paseo Ezperanza.",
-      "purpose_raw": "To improve the reliability of the distribution system serving Brgy. Banilad by facilitating installation of distribution transformer and installation of secondary pole",
-      "parse_status": "parsed",
-      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-november-03-08-2026",
-      "source_published_at": "2026-10-29T08:05:16.000Z"
-    },
-    {
-      "id": "2343e353ac2318b0",
-      "start": "2026-11-03T09:00:00+08:00",
-      "end": "2026-11-03T17:00:00+08:00",
-      "duration_minutes": 480,
-      "lgus": [
-        "cebu-city"
-      ],
-      "barangays": [
-        "cebu-city.sapangdaku"
-      ],
-      "unknown_area_tokens": [],
-      "areas_raw": "Portion of Sapangdaku, Cebu City, along portions of the road leading to Lanipao.",
-      "purpose_raw": "To prevent unnecessary interruptions due to obstruction of pole in the distribution system serving Brgy. Sapangdaku by facilitating relocation of primary pole as per customer request",
-      "parse_status": "parsed",
-      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-november-03-08-2026",
-      "source_published_at": "2026-10-29T08:05:16.000Z"
-    },
-    {
-      "id": "31ca6d68ba389029",
-      "start": "2026-11-03T22:00:00+08:00",
-      "end": "2026-11-04T06:00:00+08:00",
-      "duration_minutes": 480,
-      "lgus": [
-        "naga"
-      ],
-      "barangays": [
-        "naga.tuyan"
-      ],
-      "unknown_area_tokens": [],
-      "areas_raw": "Portion of Tuyan, City of Naga, along portion of Cebu South Road,",
-      "purpose_raw": "To improve the reliability of the distribution system serving Brgy. Tuyan by facilitating 69kV pole installation and dressing",
-      "parse_status": "parsed",
-      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-november-03-08-2026",
-      "source_published_at": "2026-10-29T08:05:16.000Z"
-    },
-    {
-      "id": "8a8baadaa7358888",
-      "start": "2026-11-04T05:00:00+08:00",
-      "end": "2026-11-04T13:00:00+08:00",
-      "duration_minutes": 480,
-      "lgus": [
-        "cebu-city"
-      ],
-      "barangays": [
-        "cebu-city.cogon-ramos",
-        "cebu-city.zapatera"
-      ],
-      "unknown_area_tokens": [],
-      "areas_raw": "Portion of Cogon Ramos & Zapatera, Cebu City, along portions of D. Jakosalem Street, E. Benedicto Street, Gen. Sepulveda Street, Rahman Street, Singson Street, & V. Ranudo Street, and Queensland Manor Condo, Spianada Condominium Residences, & Taup",
-      "purpose_raw": "To improve the reliability of the distribution system serving Brgy. Cogon Ramos & Zapatera by facilitating installation of secondary pole",
-      "parse_status": "parsed",
-      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-november-03-08-2026",
-      "source_published_at": "2026-10-29T08:05:16.000Z"
-    },
     {
       "id": "d83d1375106014b3",
       "start": "2026-11-04T09:00:00+08:00",
@@ -2321,6 +2230,305 @@
       "parse_status": "partial",
       "source_post_url": "https://www.visayanelectric.com/post/service-interruption-november-29-december-5-2026",
       "source_published_at": "2026-11-26T06:38:56.000Z"
+    },
+    {
+      "id": "95959d50a5c625c5",
+      "start": "2026-12-06T06:00:00+08:00",
+      "end": "2026-12-06T18:00:00+08:00",
+      "duration_minutes": 720,
+      "lgus": [
+        "mandaue-city"
+      ],
+      "barangays": [
+        "mandaue-city.ibabao-estancia",
+        "mandaue-city.maguikay",
+        "mandaue-city.pakna-an",
+        "mandaue-city.tabok",
+        "mandaue-city.tipolo"
+      ],
+      "unknown_area_tokens": [
+        "Brgys. Cambaro"
+      ],
+      "areas_raw": "Portion of Brgys. Cambaro, Ibabao-Estancia, Maguikay, Paknaan, Tabok & Tipolo, Mandaue City, along portions of Central Nautical Highway, M.C. Briones Street, M.D. Echavez Street, N.S. Cabahug Street, P. Ouano Road & S.B. Cabahug Street View the map here: https://tinyurl.com/2s3mdurb",
+      "purpose_raw": "To prevent unnecessary interruptions due to obstruction of pole in the distribution system serving Brgy. Cambaro, Ibabao-Estancia, Maguikay, Paknaan, Tabok & Tipolo by facilitating relocation of primary pole as per customer request",
+      "parse_status": "partial",
+      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "source_published_at": "2026-12-03T07:02:24.000Z"
+    },
+    {
+      "id": "42dfbd16e5855b9b",
+      "start": "2026-12-07T07:00:00+08:00",
+      "end": "2026-12-07T17:00:00+08:00",
+      "duration_minutes": 600,
+      "lgus": [
+        "cebu-city"
+      ],
+      "barangays": [
+        "cebu-city.luz"
+      ],
+      "unknown_area_tokens": [],
+      "areas_raw": "Portion of Brgy. Luz, Cebu City, along portion of Cardinal Rosales Ave only. View the map here: https://tinyurl.com/2ydnuyqt Note: This advisory updates our newspaper publication regarding the affected location.",
+      "purpose_raw": "To improve the reliability of the distribution system serving Brgy. Luz by facilitating installation of power cables for underground power lines",
+      "parse_status": "parsed",
+      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "source_published_at": "2026-12-03T07:02:24.000Z"
+    },
+    {
+      "id": "38fa59a6fa4b8395",
+      "start": "2026-12-07T22:00:00+08:00",
+      "end": "2026-12-08T06:00:00+08:00",
+      "duration_minutes": 480,
+      "lgus": [
+        "naga"
+      ],
+      "barangays": [
+        "naga.inayagan"
+      ],
+      "unknown_area_tokens": [],
+      "areas_raw": "Portion of Brgy. Inayagan, City of Naga, along portion of Cebu South Road View the map here: https://tinyurl.com/ycxssm62",
+      "purpose_raw": "To improve the reliability of the distribution system serving Brgy. Inayagan by facilitating 69kV pole installation and dressing",
+      "parse_status": "parsed",
+      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "source_published_at": "2026-12-03T07:02:24.000Z"
+    },
+    {
+      "id": "b89ac1dc1b77f9b3",
+      "start": "2026-12-08T08:00:00+08:00",
+      "end": "2026-12-08T17:00:00+08:00",
+      "duration_minutes": 540,
+      "lgus": [
+        "talisay-city"
+      ],
+      "barangays": [
+        "talisay-city.dumlog"
+      ],
+      "unknown_area_tokens": [],
+      "areas_raw": "Portion of Brgy. Dumlog, Talisay City, along portions of San Isidro Road & Tres Aliños Street View the map here: https://tinyurl.com/5ejmexsb CITY OF NAGA",
+      "purpose_raw": "To improve the reliability of the distribution system serving Brgy. Dumlog by facilitating reconstruction of primary lines",
+      "parse_status": "parsed",
+      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "source_published_at": "2026-12-03T07:02:24.000Z"
+    },
+    {
+      "id": "a4e50a3557799f4f",
+      "start": "2026-12-08T09:00:00+08:00",
+      "end": "2026-12-08T17:00:00+08:00",
+      "duration_minutes": 480,
+      "lgus": [
+        "consolacion",
+        "liloan"
+      ],
+      "barangays": [
+        "consolacion.tayud",
+        "liloan.tayud",
+        "liloan.yati"
+      ],
+      "unknown_area_tokens": [
+        "Brgys. Jugan"
+      ],
+      "areas_raw": "Portion of Brgys. Jugan, Tayud & Yati, Consolacion & Liloan, along portions of Bagong Daan Road View the map here: https://tinyurl.com/ypaf83zb MUNICIPALITY OF LILOAN",
+      "purpose_raw": "To increase the capacity of the distribution system serving Brgy. Jugan, Tayud & Yati by facilitating upgrading of distribution transformer",
+      "parse_status": "partial",
+      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "source_published_at": "2026-12-03T07:02:24.000Z"
+    },
+    {
+      "id": "94de90c910c72c96",
+      "start": "2026-12-08T09:00:00+08:00",
+      "end": "2026-12-08T16:00:00+08:00",
+      "duration_minutes": 420,
+      "lgus": [
+        "san-fernando"
+      ],
+      "barangays": [
+        "san-fernando.pitalo",
+        "san-fernando.poblacion-north",
+        "san-fernando.san-isidro",
+        "san-fernando.tananas"
+      ],
+      "unknown_area_tokens": [
+        "Brgys. Ilaya"
+      ],
+      "areas_raw": "Portion of Brgys. Ilaya, Pitalo, Poblacion North, San Isidro & Tananas, San Fernando, along portions of Climaco St., Ilaya-San Isidro Rd., Manapsal St., Paradero St., Tananas Rd., Tapere St., Yangyang St. & Cebu South Rd. View the map here: https://tinyurl.com/3buvjrc3",
+      "purpose_raw": "To improve the reliability of the distribution system serving Brgy. Ilaya, Pitalo, Poblacion North, San Isidro & Tananas by facilitating line reliability works of secondary lines",
+      "parse_status": "partial",
+      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "source_published_at": "2026-12-03T07:02:24.000Z"
+    },
+    {
+      "id": "1044dfba41bd2bf3",
+      "start": "2026-12-09T09:00:00+08:00",
+      "end": "2026-12-09T17:00:00+08:00",
+      "duration_minutes": 480,
+      "lgus": [
+        "cebu-city"
+      ],
+      "barangays": [
+        "cebu-city.kalunasan"
+      ],
+      "unknown_area_tokens": [
+        "Brgys. Guadalupe"
+      ],
+      "areas_raw": "Portion of Brgys. Guadalupe & Kalunasan, Cebu City, along portions of Don A. Quijada Street, J. Labra Street, Tuscania Road & V. Rama Avenue View the map here: https://tinyurl.com/27l2azt4",
+      "purpose_raw": "To improve the reliability of the distribution system serving Brgy. Guadalupe & Kalunasan by facilitating rerouting of primary lines",
+      "parse_status": "partial",
+      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "source_published_at": "2026-12-03T07:02:24.000Z"
+    },
+    {
+      "id": "6f97470c8609fdca",
+      "start": "2026-12-09T09:00:00+08:00",
+      "end": "2026-12-09T17:00:00+08:00",
+      "duration_minutes": 480,
+      "lgus": [
+        "cebu-city"
+      ],
+      "barangays": [
+        "cebu-city.binaliw"
+      ],
+      "unknown_area_tokens": [],
+      "areas_raw": "Portion of Brgy. Binaliw, Cebu City, along portion of Binaliw Road View the map here: https://tinyurl.com/2dbmwuxf",
+      "purpose_raw": "To improve the reliability of the distribution system serving Brgy. Binaliw by facilitating installation of distribution transformer and installation of primary pole",
+      "parse_status": "parsed",
+      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "source_published_at": "2026-12-03T07:02:24.000Z"
+    },
+    {
+      "id": "81636194e77744b3",
+      "start": "2026-12-09T09:00:00+08:00",
+      "end": "2026-12-09T17:00:00+08:00",
+      "duration_minutes": 480,
+      "lgus": [
+        "naga",
+        "san-fernando"
+      ],
+      "barangays": [
+        "naga.langtad"
+      ],
+      "unknown_area_tokens": [
+        "Brgys. Pitalo"
+      ],
+      "areas_raw": "Portion of Brgys. Pitalo & Langtad, San Fernando & City of Naga, along portion of Cebu South Road View the map here: https://tinyurl.com/26fg3x3g",
+      "purpose_raw": "To increase the capacity of the distribution system serving Brgy. Pitalo & Langtad by facilitating installation of distribution transformer",
+      "parse_status": "partial",
+      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "source_published_at": "2026-12-03T07:02:24.000Z"
+    },
+    {
+      "id": "21aff9e0742785b6",
+      "start": "2026-12-09T09:00:00+08:00",
+      "end": "2026-12-09T14:00:00+08:00",
+      "duration_minutes": 300,
+      "lgus": [
+        "minglanilla"
+      ],
+      "barangays": [
+        "minglanilla.camp-7"
+      ],
+      "unknown_area_tokens": [],
+      "areas_raw": "Portion of Brgy. Camp 7, Minglanilla, along portion of Brgy. Camp 8 Rd. View the map here: https://tinyurl.com/2832fbh3 MUNICIPALITY OF SAN FERNANDO",
+      "purpose_raw": "To increase the capacity of the distribution system serving Brgy. Camp 7 by facilitating installation of distribution transformer",
+      "parse_status": "parsed",
+      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "source_published_at": "2026-12-03T07:02:24.000Z"
+    },
+    {
+      "id": "f71996236bf4dc46",
+      "start": "2026-12-09T22:00:00+08:00",
+      "end": "2026-12-10T05:00:00+08:00",
+      "duration_minutes": 420,
+      "lgus": [
+        "mandaue-city"
+      ],
+      "barangays": [
+        "mandaue-city.tipolo"
+      ],
+      "unknown_area_tokens": [
+        "Brgys. Centro"
+      ],
+      "areas_raw": "Portion of Brgys. Centro & Tipolo, Mandaue City, along portions of Ouano Avenue, F.E. Zuellig Avenue, A. Soriano Avenue, Jose L. Briones & J.M. Ceniza, including portion of Sitio Bohol-Bohol View the map here: https://tinyurl.com/33hx3my6",
+      "purpose_raw": "To improve the reliability of the distribution system serving Brgy. Centro & Tipolo by facilitating removal of line device hardware (DS/FCO/Insulator/LBS) and installation of automatic reclosing device (recloser)",
+      "parse_status": "partial",
+      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "source_published_at": "2026-12-03T07:02:24.000Z"
+    },
+    {
+      "id": "f8acd3c884b515cd",
+      "start": "2026-12-10T07:00:00+08:00",
+      "end": "2026-12-10T17:00:00+08:00",
+      "duration_minutes": 600,
+      "lgus": [
+        "cebu-city"
+      ],
+      "barangays": [
+        "cebu-city.bonbon",
+        "cebu-city.buot-taup-pardo",
+        "cebu-city.pung-ol-sibugay"
+      ],
+      "unknown_area_tokens": [
+        "Brgys. Babag"
+      ],
+      "areas_raw": "Portion of Brgys. Babag, Bonbon, Buot & Pung-ol Sibugay, Cebu City, along portions of Bonbon-Sudlon 2 Barangay Road & Cebu Transcentral Highway View the map here: https://tinyurl.com/22fk4y6b MANDAUE CITY",
+      "purpose_raw": "To prevent unnecessary interruptions due to obstruction of pole in the distribution system serving Brgy. Babag, Bonbon, Buot & Pung-ol Sibugay by facilitating relocation of primary pole as per customer request",
+      "parse_status": "partial",
+      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "source_published_at": "2026-12-03T07:02:24.000Z"
+    },
+    {
+      "id": "d4412eaafc778f6c",
+      "start": "2026-12-10T07:00:00+08:00",
+      "end": "2026-12-10T16:00:00+08:00",
+      "duration_minutes": 540,
+      "lgus": [
+        "liloan"
+      ],
+      "barangays": [
+        "liloan.jubay"
+      ],
+      "unknown_area_tokens": [],
+      "areas_raw": "Portion of Brgy. Jubay, Liloan, along portion of Fatima Rd., including portions of Sitios Kaimpyang, Tubigan & San Antonio View the map here: https://tinyurl.com/282hzg6o MUNICIPALITY OF MINGLANILLA",
+      "purpose_raw": "To improve the reliability of the distribution system serving Brgy. Jubay by facilitating 69kV pole installation and dressing",
+      "parse_status": "parsed",
+      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "source_published_at": "2026-12-03T07:02:24.000Z"
+    },
+    {
+      "id": "dc9b1cbd622edeba",
+      "start": "2026-12-10T22:00:00+08:00",
+      "end": "2026-12-11T06:00:00+08:00",
+      "duration_minutes": 480,
+      "lgus": [
+        "naga"
+      ],
+      "barangays": [
+        "naga.tuyan"
+      ],
+      "unknown_area_tokens": [],
+      "areas_raw": "Portion of Brgy. Tuyan, City of Naga, along portion of Cebu South Road View the map here: https://tinyurl.com/239pfdga MUNICIPALITY OF CONSOLACION",
+      "purpose_raw": "To improve the reliability of the distribution system serving Brgy. Tuyan by facilitating 69kV pole installation and dressing",
+      "parse_status": "parsed",
+      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "source_published_at": "2026-12-03T07:02:24.000Z"
+    },
+    {
+      "id": "7e75cf30f213e322",
+      "start": "2026-12-11T09:00:00+08:00",
+      "end": "2026-12-11T17:00:00+08:00",
+      "duration_minutes": 480,
+      "lgus": [
+        "mandaue-city"
+      ],
+      "barangays": [
+        "mandaue-city.cubacub"
+      ],
+      "unknown_area_tokens": [
+        "Brgys. Canduman"
+      ],
+      "areas_raw": "Portion of Brgys. Canduman & Cubacub, Mandaue City, along portion of H. Abellana Street View the map here: https://tinyurl.com/24mcq86d TALISAY CITY",
+      "purpose_raw": "To improve the reliability of the distribution system serving Brgy. Canduman & Cubacub by facilitating tapping of primary lines",
+      "parse_status": "partial",
+      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-december-6-12-2026",
+      "source_published_at": "2026-12-03T07:02:24.000Z"
     }
   ]
 }
