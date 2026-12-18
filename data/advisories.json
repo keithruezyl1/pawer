@@ -1,44 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T09:26:24.664Z",
+  "generated_at": "2026-12-18T04:40:48.827Z",
   "source_attribution": "Visayan Electric Company — public service-interruption advisories (visayanelectric.com)",
   "outages": [
-    {
-      "id": "0dee846e506beced",
-      "start": "2026-11-17T22:00:00+08:00",
-      "end": "2026-11-18T06:00:00+08:00",
-      "duration_minutes": 480,
-      "lgus": [
-        "naga"
-      ],
-      "barangays": [
-        "naga.tuyan"
-      ],
-      "unknown_area_tokens": [],
-      "areas_raw": "Portion of Tuyan, City of Naga, along portion of Cebu South Road",
-      "purpose_raw": "To improve the reliability of the distribution system serving Brgy. Tuyan by facilitating 69kV pole installation and dressing",
-      "parse_status": "parsed",
-      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-november-15-21-2026",
-      "source_published_at": "2026-11-12T05:42:06.000Z"
-    },
-    {
-      "id": "641d162673ed54a1",
-      "start": "2026-11-18T08:00:00+08:00",
-      "end": "2026-11-18T12:00:00+08:00",
-      "duration_minutes": 240,
-      "lgus": [
-        "mandaue-city"
-      ],
-      "barangays": [
-        "mandaue-city.alang-alang"
-      ],
-      "unknown_area_tokens": [],
-      "areas_raw": "Portion of Alang-Alang, Mandaue City, along portions of Marciano Quizon Street & R. Colina Street",
-      "purpose_raw": "To improve the reliability of the distribution system serving Brgy. Alang-Alang by facilitating removal of distribution transformer",
-      "parse_status": "parsed",
-      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-november-15-21-2026",
-      "source_published_at": "2026-11-12T05:42:06.000Z"
-    },
     {
       "id": "5fff1d0c9ddb66b2",
       "start": "2026-11-18T09:00:00+08:00",
@@ -100,25 +64,6 @@
       "unknown_area_tokens": [],
       "areas_raw": "Portion of Central Poblacion, Colon, North Poblacion, Tangke, West Poblacion & East Poblacion, City of Naga, along portions of Sitios Antonio Luna Pulpugan, Apache, Buli, Ecology, Manggahan, Panaghiusa, & Samno, and Mankikis Compound, Mankikis Village, Saudi Village, Sea Side Village, & Sunrise Village",
       "purpose_raw": "To increase the capacity of the distribution system serving Brgy. Central Poblacion, Colon, North Poblacion, Tangke, West Poblacion & East Poblacion by facilitating extension of primary lines (line stringing)",
-      "parse_status": "parsed",
-      "source_post_url": "https://www.visayanelectric.com/post/service-interruption-november-15-21-2026",
-      "source_published_at": "2026-11-12T05:42:06.000Z"
-    },
-    {
-      "id": "f9ea1c3b9b5f0a77",
-      "start": "2026-11-18T09:00:00+08:00",
-      "end": "2026-11-18T11:00:00+08:00",
-      "duration_minutes": 120,
-      "lgus": [
-        "cebu-city"
-      ],
-      "barangays": [
-        "cebu-city.mabolo",
-        "cebu-city.kasambagan"
-      ],
-      "unknown_area_tokens": [],
-      "areas_raw": "Portion of Mabolo & Kasambagan, Cebu City, along portions of J. Abad Santos Street, Pres Laurel Street, Pres. Magsaysay Street, Pres. Magsaysay Street Tandang Sora Street, Pres. Quirino Street, & Pres. Roxas Street",
-      "purpose_raw": "To increase the capacity of the distribution system serving Brgy. Mabolo & Kasambagan by facilitating installation of distribution transformer",
       "parse_status": "parsed",
       "source_post_url": "https://www.visayanelectric.com/post/service-interruption-november-15-21-2026",
       "source_published_at": "2026-11-12T05:42:06.000Z"
@@ -1777,7 +1722,7 @@
       "source_published_at": "2026-12-17T06:45:07.000Z"
     },
     {
-      "id": "39d8765673f86cf4",
+      "id": "7c059dacf4a6c003",
       "start": "2026-12-21T08:00:00+08:00",
       "end": "2026-12-21T10:00:00+08:00",
       "duration_minutes": 120,
@@ -1792,14 +1737,14 @@
       "unknown_area_tokens": [
         "Brgys. Calajo-an"
       ],
-      "areas_raw": "Portion of Brgys. Calajo-an, Tulay, Ward II & Ward I, Minglanilla, along 18 de Julio St., Caballero St., Bacay Rd., A. Apostol St., Fukudo Ave., and M.H. Selma St. Lower Calajoan. View the map here: https://tinyurl.com/ytsxdzrh",
+      "areas_raw": "Portion of Brgys. Calajo-an, Tulay, Ward II & Ward I, Minglanilla, along 18 de Julio St., Caballero St., Bacay Rd., A. Apostol St., Fukudo Ave., and M.H. Selma St. Lower Calajoan. View the map here: https://tinyurl.com/2a9ktpyb",
       "purpose_raw": "To ensure the safety of personnel working on the line.",
       "parse_status": "partial",
       "source_post_url": "https://www.visayanelectric.com/post/service-interruption-december-20-23-2026",
       "source_published_at": "2026-12-17T06:45:07.000Z"
     },
     {
-      "id": "836ff8838e726816",
+      "id": "cdaeec7798468ea6",
       "start": "2026-12-21T08:00:00+08:00",
       "end": "2026-12-21T17:00:00+08:00",
       "duration_minutes": 540,
@@ -1814,7 +1759,7 @@
       "unknown_area_tokens": [
         "Brgys. Calajo-an"
       ],
-      "areas_raw": "Portion of Brgys. Calajo-an, Tulay, Ward II & Ward I, Minglanilla, along 18 de Julio St., Caballero St., Bacay Rd., A. Apostol St., Fukudo Ave., and M.H. Selma St. Lower Calajoan. View the map here: https://tinyurl.com/44tsn6ur",
+      "areas_raw": "Portion of Brgys. Calajo-an, Tulay, Ward II & Ward I, Minglanilla, along 18 de Julio St., Caballero St., Bacay Rd., A. Apostol St., Fukudo Ave., and M.H. Selma St. Lower Calajoan. View the map here: https://tinyurl.com/49zw5ej9",
       "purpose_raw": "To improve the reliability of the distribution system serving Brgy. Calajo-an, Tulay, Ward II & Ward I by facilitating installation of automatic reclosing device (recloser) and relocation of primary pole as per customer request.",
       "parse_status": "partial",
       "source_post_url": "https://www.visayanelectric.com/post/service-interruption-december-20-23-2026",
@@ -1875,7 +1820,7 @@
       "source_published_at": "2026-12-17T06:45:07.000Z"
     },
     {
-      "id": "79338ca775c5f520",
+      "id": "16df1468d54db55d",
       "start": "2026-12-21T16:00:00+08:00",
       "end": "2026-12-21T17:00:00+08:00",
       "duration_minutes": 60,
@@ -1890,7 +1835,7 @@
       "unknown_area_tokens": [
         "Brgys. Calajo-an"
       ],
-      "areas_raw": "Portion of Brgys. Calajo-an, Tulay, Ward II & Ward I, Minglanilla, along 18 de Julio St., Caballero St., Bacay Rd., A. Apostol St., Fukudo Ave., and M.H. Selma St. Lower Calajoan. View the map here: https://tinyurl.com/ytsxdzrh CITY OF NAGA",
+      "areas_raw": "Portion of Brgys. Calajo-an, Tulay, Ward II & Ward I, Minglanilla, along 18 de Julio St., Caballero St., Bacay Rd., A. Apostol St., Fukudo Ave., and M.H. Selma St. Lower Calajoan. View the map here: https://tinyurl.com/2a9ktpyb CITY OF NAGA",
       "purpose_raw": "To ensure the safety of personnel working on the line.",
       "parse_status": "partial",
       "source_post_url": "https://www.visayanelectric.com/post/service-interruption-december-20-23-2026",
